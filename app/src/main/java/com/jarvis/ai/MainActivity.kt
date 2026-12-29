@@ -57,8 +57,11 @@ class MainActivity : Activity() {
 
             status.text = "आपने कहा: $command"
 
-            when {
-                command.contains("यूट्यूब") -> openApp("com.google.android.youtube")
+            when {command.contains("व्हाट्सएप") -> openApp("com.whatsapp")
+    
+                commandcommand.contains("इंस्टाग्राम") -> openApp("com.instagram.android")
+                
+                    .contains("यूट्यूब") -> openApp("com.google.android.youtube")
                 command.contains("व्हाट्सएप") -> openApp("com.whatsapp")
                 command.contains("क्रोम") -> openApp("com.android.chrome")
                 command.contains("सेटिंग") -> startActivity(Intent(android.provider.Settings.ACTION_SETTINGS))
